@@ -12,9 +12,9 @@
 | [jiandu-glyph-retrieval](https://github.com/han-dh/jiandu-glyph-retrieval) | 面向简牍残字的候选检索：按简切分 / 排除同简 / 超参冻结（MIT） |
 | [classical-chinese-skills](https://github.com/han-dh/classical-chinese-skills) | 汉语言文学专业 AI 技能合集（MIT） |
 
-## 旗舰应用（个人账号维护中）
+## 旗舰应用
 
-- [一个字的一生](https://ivan666jjj.github.io/yigezi/) —— 10,249 小篆 / 1,425 甲骨文 / 9,815 条《说文》· 153★ / 29 fork
+- [一个字的一生](https://han-dh.github.io/yigezi/) —— 10,249 小篆 / 1,425 甲骨文 / 9,815 条《说文》· 153★ / 29 fork
 - [圆明园数字复原计划](https://ivan666jjj.github.io/yuanmingyuan-restoration/) —— 116 景开放（107 已复原 / 9 待修复，107 带 3D）· 146★ / 8 fork
 
 ## 联系
